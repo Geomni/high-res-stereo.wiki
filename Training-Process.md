@@ -10,7 +10,7 @@ docker run -it --gpus all -v /data/model:/workspace/model -v /data/data:/workspa
 
 ## Run training script p3.2xlarge
 ```bash
-python train.py --savemodel /workspace/model --database /workspace/data --persist_to_s3 --experiment_name test_p3 --use_tiny_dataset  --epochs 10 --batchsize 3
+python train.py --savemodel /workspace/model --database /workspace/data --persist_to_s3 --experiment_name test_p3 --use_tiny_dataset  --epochs 10 --batchsize 10
 ```
 
 ## Setup Instance
